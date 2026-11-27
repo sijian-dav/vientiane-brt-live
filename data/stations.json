@@ -1,0 +1,181 @@
+{
+  "line_id": "brt_main",
+  "line_name": "ສາຍຫຼັກ (ດົງໂດກ ມຊ - ຕະຫຼາດເຊົ້າ)",
+  "fare_info": {
+    "currency": "LAK",
+    "note": "ກວດສອບອັດຕາຄ່າໂດຍສານຕາມໄລຍະທາງຫຼ້າສຸດ"
+  },
+  "stations": [
+    {
+      "id": "st_01",
+      "order": 1,
+      "name_lo": "ດົງໂດກ (ມຊ)",
+      "lat": 18.03364,
+      "lng": 102.63635,
+      "minutes_from_start": 0,
+      "landmarks": ["ມະຫາວິທະຍາໄລແຫ່ງຊາດ", "ມຊ", "ດົງໂດກ", "NUOL"]
+    },
+    {
+      "id": "st_02",
+      "order": 2,
+      "name_lo": "ເຮືອນພັກຊີເກມ",
+      "lat": 18.03284,
+      "lng": 102.64120,
+      "minutes_from_start": 0.8,
+      "landmarks": ["ຫໍພັກຊີເກມ", "ບ້ານຊີເກມ"]
+    },
+    {
+      "id": "st_03",
+      "order": 3,
+      "name_lo": "ຊ້າງຄູ້",
+      "lat": 18.03192,
+      "lng": 102.64680,
+      "minutes_from_start": 2.2,
+      "landmarks": ["ບ້ານຊ້າງຄູ້", "ຕະຫຼາດຊ້າງຄູ້"]
+    },
+    {
+      "id": "st_04",
+      "order": 4,
+      "name_lo": "ສະພັງເມິກ",
+      "lat": 18.03135,
+      "lng": 102.65030,
+      "minutes_from_start": 3.5,
+      "landmarks": ["ບ້ານສະພັງເມິກ", "ສະພັງມຶກ"]
+    },
+    {
+      "id": "st_05",
+      "order": 5,
+      "name_lo": "ທາງ 450 ປີ",
+      "lat": 18.02945,
+      "lng": 102.65170,
+      "minutes_from_start": 6.3,
+      "landmarks": ["ສີ່ແຍກໄຟແດງ 450 ປີ", "ຖະໜົນ 450 ປີ"]
+    },
+    {
+      "id": "st_06",
+      "order": 6,
+      "name_lo": "ທະນາຄານສົ່ງເສີມກະສິກຳ",
+      "lat": 18.02471,
+      "lng": 102.65190,
+      "minutes_from_start": 7.2,
+      "landmarks": ["APB", "ທະນາຄານສົ່ງເສີມກະສິກຳ"]
+    },
+    {
+      "id": "st_07",
+      "order": 7,
+      "name_lo": "ທະນາຄານພົງສະຫວັນ",
+      "lat": 18.02011,
+      "lng": 102.65105,
+      "minutes_from_start": 8.2,
+      "landmarks": ["Phongsavanh Bank", "ທະນາຄານພົງສະຫວັນ"]
+    },
+    {
+      "id": "st_08",
+      "order": 8,
+      "name_lo": "ພະຂາວ",
+      "lat": 18.01771,
+      "lng": 102.65045,
+      "minutes_from_start": 8.9,
+      "landmarks": ["ບ້ານພະຂາວ", "ຕະຫຼາດພະຂາວ"]
+    },
+    {
+      "id": "st_09",
+      "order": 9,
+      "name_lo": "ວິວມໍ",
+      "lat": 18.01361,
+      "lng": 102.64873,
+      "minutes_from_start": 9.9,
+      "landmarks": ["View Mall", "ສູນການຄ້າວິວມໍ"]
+    },
+    {
+      "id": "st_10",
+      "order": 10,
+      "name_lo": "ໂຮງຮຽນ SOS",
+      "lat": 18.01025,
+      "lng": 102.64755,
+      "minutes_from_start": 10.7,
+      "landmarks": ["ໂຮງຮຽນ SOS", "ບ້ານເດັກກຳພ້າ SOS"]
+    },
+    {
+      "id": "st_11",
+      "order": 11,
+      "name_lo": "ຫໍພິພິຕະພັນໄກສອນພົມວິຫານ",
+      "lat": 18.00735,
+      "lng": 102.64655,
+      "minutes_from_start": 11.6,
+      "landmarks": ["ຫໍພິພິທະພັນໄກສອນ", "ຫຼັກ 6"]
+    },
+    {
+      "id": "st_12",
+      "order": 12,
+      "name_lo": "ສູນ ICTC",
+      "lat": 17.99914,
+      "lng": 102.64323,
+      "minutes_from_start": 14.6,
+      "landmarks": ["ສູນໄອຊີທີຊີ", "ICTC", "ທາດຫຼວງ"]
+    },
+    {
+      "id": "st_13",
+      "order": 13,
+      "name_lo": "ໂພນພະເນົາ",
+      "lat": 17.99425,
+      "lng": 102.64010,
+      "minutes_from_start": 16.2,
+      "landmarks": ["ບ້ານໂພນພະເນົາ", "ສະພາແຫ່ງຊາດ"]
+    },
+    {
+      "id": "st_14",
+      "order": 14,
+      "name_lo": "ໂພນເຄັງ",
+      "lat": 17.98626,
+      "lng": 102.63495,
+      "minutes_from_start": 19.5,
+      "landmarks": ["ບ້ານໂພນເຄັງ", "ກະຊວງປ້ອງກັນປະເທດ"]
+    },
+    {
+      "id": "st_15",
+      "order": 15,
+      "name_lo": "ຫໍພິພິດທະພັນປ້ອງກັນຄວາມສະຫງົບ",
+      "lat": 17.97964,
+      "lng": 102.62958,
+      "minutes_from_start": 21.8,
+      "landmarks": ["ຫໍພິພິທະພັນ ປກສ", "ກະຊວງ ປກສ"]
+    },
+    {
+      "id": "st_16",
+      "order": 16,
+      "name_lo": "ໂພນສະອາດ",
+      "lat": 17.97585,
+      "lng": 102.62455,
+      "minutes_from_start": 24.3,
+      "landmarks": ["ບ້ານໂພນສະອາດ", "ໜອງບອນ"]
+    },
+    {
+      "id": "st_17",
+      "order": 17,
+      "name_lo": "ປະຕູໄຊ",
+      "lat": 17.97025,
+      "lng": 102.61865,
+      "minutes_from_start": 26.3,
+      "landmarks": ["Patuxay", "ສວນປະຕູໄຊ", "ຫ້ອງວ່າການລັດຖະບານ"]
+    },
+    {
+      "id": "st_18",
+      "order": 18,
+      "name_lo": "ທາດຝຸ່ນ",
+      "lat": 17.96785,
+      "lng": 102.61570,
+      "minutes_from_start": 27.8,
+      "landmarks": ["ວັດທາດຝຸ່ນ", "ຖະໜົນລ້ານຊ້າງ", "ໂຮງໝໍມະໂຫສົດ"]
+    },
+    {
+      "id": "st_19",
+      "order": 19,
+      "name_lo": "ຕະຫຼາດເຊົ້າ",
+      "lat": 17.96535,
+      "lng": 102.61310,
+      "minutes_from_start": 29.5,
+      "landmarks": ["Talat Sao", "ຄິວລົດເມຕະຫຼາດເຊົ້າ", "ສູນການຄ້າຕະຫຼາດເຊົ້າ"]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VTE BRT Map - ແຜນທີ່ ແລະ ເວລາລົດເມດ່ວນວຽງຈັນ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">🚌 <strong>VTE BRT</strong> <span class="badge-live">Live</span></div>
+    <div id="traffic-badge" class="traffic-badge">ກຳລັງໂຫຼດ...</div>
+  </header>
+
+  <div id="gps-banner" class="gps-banner" role="status" hidden>
+    <span>📍 ກະລຸນາອະນຸຍາດ GPS ເພື່ອເຊື່ອມຕໍ່ຕຳແໜ່ງລົດ</span>
+    <button id="connect-gps-btn" type="button">ເຊື່ອມຕໍ່ GPS</button>
+  </div>
+
+  <main id="map"></main>
+
+  <section class="bottom-panel">
+    <div class="route-selectors">
+      <div class="select-group">
+        <div class="start-label-row">
+          <label for="start-station">🟢 ຕົ້ນທາງ (ຂຶ້ນຢູ່):</label>
+          <button id="nearest-station-btn" class="nearest-station-btn" type="button">📍 ໃກ້ຂ້ອຍ</button>
+        </div>
+        <select id="start-station"></select>
+      </div>
+      <button id="swap-btn" class="swap-btn" title="ສະຫຼັບທິດທາງ">⇅</button>
+      <div class="select-group">
+        <label for="end-station">🔴 ປາຍທາງ (ລົງຢູ່):</label>
+        <select id="end-station"></select>
+      </div>
+    </div>
+
+    <div id="trip-info" class="trip-info">
+      <div class="stat-grid">
+        <div class="stat-card">
+          <span class="stat-label">⏱️ ເວລາ</span>
+          <strong id="est-time">-- ນາທີ</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">🚏 ຈຳນວນປ້າຍ</span>
+          <strong id="stop-count">-- ສະຖານີ</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">💰 ຄ່າໂດຍສານ</span>
+          <strong id="est-fare">-- ກີບ</strong>
+        </div>
+      </div>
+      <div id="landmark-hint" class="landmark-hint"></div>
+      <div class="landmark-hint">💳 ວິທີຈ່າຍ: ສະແກນ QR ທະນາຄານ • ບັດໂດຍສານ • ເງິນສົດ</div>
+    </div>
+
+    <div id="live-status-box" class="live-status-box">
+      ຍັງບໍ່ມີລາຍງານລົດຜ່ານໃນ 30 ນາທີຜ່ານມາ
+    </div>
+    <div id="sync-status" class="sync-status" data-state="local" role="status">
+      Firebase ຍັງບໍ່ໄດ້ຕັ້ງຄ່າ • ໃຊ້ localStorage ໃນເຄື່ອງນີ້
+    </div>
+
+    <button id="checkin-btn" class="checkin-btn">
+      🚌 ແຈ້ງຕຳແໜ່ງ: ຂ້ອຍຢູ່ເທິງລົດ BRT ຄັນນີ້
+    </button>
+    <p class="gps-helper-note">ℹ️ ເມື່ອກົດແຈ້ງ, ລະບົບຈະແຊร์ພິກັດ GPS ຂອງທ່ານແບບບໍ່ລະບຸຕົວຕົນເປັນເວລາສູງສຸດ 30 ນາທີ ເພື່ອໃຫ້ຜູ້ໂດຍສານຄົນອື່ນເຫັນລົດເຄື່ອນທີ່ສົດ (ປິດອັດຕະໂນມັດເມື່ອຄົບ 30 ນາທີ)</p>
+    <button id="stop-checkin-btn" class="stop-checkin-btn" type="button" hidden>ຢຸດແຊร์ (Stop)</button>
+
+    <footer class="disclaimer">
+      ເວັບໄຊອິດສະຫຼະພັດທະນາເພື່ອຊ່ວຍການເດີນທາງ (ບໍ່ແມ່ນເວັບທາງການຂອງພາກລັດ)
+    </footer>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script defer id="firebase-database-sdk" src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
